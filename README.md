@@ -10,14 +10,14 @@ Guide Raftaar through a 3D obstacle course in Unity. Weave between blocks, time 
 
 ## Screenshots
 
-![Raftaar at the start of the course]<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1045a55d-6f25-412d-a4c1-e4b407cbaad4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1045a55d-6f25-412d-a4c1-e4b407cbaad4" />
 
 
-![Projectiles in flight and the on-screen hit counter](<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/604553dd-d910-4102-ac2c-fbc3901afcb4" />
-)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/604553dd-d910-4102-ac2c-fbc3901afcb4" />
 
-![Raftaar rounding the bend after hitting a spinning barrier, with one hit on the counter](<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/912c30b4-0241-495a-a862-2ac9d7086825" />
-)
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/912c30b4-0241-495a-a862-2ac9d7086825" />
+
 
 ## Run locally
 
